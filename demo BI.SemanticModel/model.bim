@@ -129,6 +129,12 @@
             ],
             "expression": "AVERAGE(fNegocios[Vendas])",
             "lineageTag": "c95017e6-bebb-4c9d-aa77-58b5213b4ec2"
+          },
+          {
+            "name": "Qtda de vendas",
+            "expression": "DISTINCTCOUNT(fNegocios[Vendas])",
+            "formatString": "0",
+            "lineageTag": "65ca47c7-a990-437a-8f29-1356b85abc98"
           }
         ],
         "partitions": [

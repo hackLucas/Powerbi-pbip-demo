@@ -1,0 +1,74 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.4.0/schema.json",
+  "name": "d54f812830c0ef4e6eb7",
+  "position": {
+    "x": 901.88620420888537,
+    "y": 18.955572876071706,
+    "z": 2,
+    "height": 177.58378799688228,
+    "width": 267.373343725643,
+    "tabOrder": 2
+  },
+  "visual": {
+    "visualType": "cardVisual",
+    "query": {
+      "queryState": {
+        "Data": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fNegocios"
+                    }
+                  },
+                  "Property": "Qtda de vendas"
+                }
+              },
+              "queryRef": "fNegocios.Qtda de vendas",
+              "nativeQueryRef": "Qtda de vendas"
+            }
+          ]
+        }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Measure": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "fNegocios"
+                  }
+                },
+                "Property": "Qtda de vendas"
+              }
+            },
+            "direction": "Descending"
+          }
+        ],
+        "isDefaultSort": true
+      }
+    },
+    "drillFilterOtherVisuals": true
+  },
+  "filterConfig": {
+    "filters": [
+      {
+        "name": "87eb96b01046aeaa08e7",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "fNegocios"
+              }
+            },
+            "Property": "Qtda de vendas"
+          }
+        },
+        "type": "Advanced"
+      }
+    ]
+  }
+}
