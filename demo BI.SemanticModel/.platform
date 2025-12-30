@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "SemanticModel",
+    "displayName": "demo BI"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "361999e3-22f1-4f97-90a7-c131c0371109"
+  }
+}

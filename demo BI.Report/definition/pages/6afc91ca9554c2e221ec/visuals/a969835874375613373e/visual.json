@@ -1,0 +1,107 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.4.0/schema.json",
+  "name": "a969835874375613373e",
+  "position": {
+    "x": 404.0530007794232,
+    "y": 367.13951675759932,
+    "z": 1,
+    "height": 258.39438815276691,
+    "width": 532.75136399064684,
+    "tabOrder": 1
+  },
+  "visual": {
+    "visualType": "columnChart",
+    "query": {
+      "queryState": {
+        "Category": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fNegocios"
+                    }
+                  },
+                  "Property": "País"
+                }
+              },
+              "queryRef": "fNegocios.País",
+              "nativeQueryRef": "País",
+              "active": true
+            }
+          ]
+        },
+        "Y": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fNegocios"
+                    }
+                  },
+                  "Property": "Média de vendas"
+                }
+              },
+              "queryRef": "fNegocios.Média de vendas",
+              "nativeQueryRef": "Média de vendas"
+            }
+          ]
+        }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Measure": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "fNegocios"
+                  }
+                },
+                "Property": "Média de vendas"
+              }
+            },
+            "direction": "Descending"
+          }
+        ],
+        "isDefaultSort": true
+      }
+    },
+    "drillFilterOtherVisuals": true
+  },
+  "filterConfig": {
+    "filters": [
+      {
+        "name": "2f7ff6713033cd6c4b98",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "fNegocios"
+              }
+            },
+            "Property": "País"
+          }
+        },
+        "type": "Categorical"
+      },
+      {
+        "name": "cedfbb3031841d6eba9c",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "fNegocios"
+              }
+            },
+            "Property": "Média de vendas"
+          }
+        },
+        "type": "Advanced"
+      }
+    ]
+  }
+}
